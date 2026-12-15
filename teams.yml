@@ -8,11 +8,8 @@ teams:
     members: []
   - name: opencrms-maintainers
     maintainers:
-      - ryjones
-    members:
       - dave-promulgare
-      - Ferrisama
-      - Shivanant
+    members:
       - vinaysingh8866
 repositories:
   - name: .github
